@@ -57,3 +57,5 @@ Q . . . . . . .
     - Implement a backtracking function `solve(row)`.
     - Use a helper function `isSafe(row, col)` to check conflicts.
     - Base case: If all queens are placed, print the board and exit (or return true).
+2.  **Analysis**:
+    - At the end of your code, add a comment analyzing the **Time Complexity** of the N-Queens backtracking algorithm.

@@ -53,3 +53,5 @@ Postorder: 7 5 15 10 40 30
     -   Implement standard BST operations.
     -   Follow the **Implementation Rules** above precisely.
     -   Ensure `print` functions match the required format.
+2.  **Analysis**:
+    -   At the end of your code, add a comment analyzing the **Time Complexity** of Insert, Delete, and Search operations in a BST (Best vs Worst case).

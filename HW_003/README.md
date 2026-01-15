@@ -33,6 +33,7 @@ Output: `[True, False, True, False]`
     - `arr[]`: The input array of integers.
     - `res_arr[]`: The boolean array to store results.
     - `main` function is already implemented to handle large inputs and formatting.
+    - **Analysis**: At the end of your code, add a comment analyzing the **tight Big O** complexity of your solution for both Time and Space.
 
 2.  **Compile and Run**:
     ```sh

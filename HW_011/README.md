@@ -69,6 +69,7 @@ W 601
 1.  **Edit `homework.c`**:
     -   **Do not modify the `main` function's parsing logic**. The template handles reading the Item List, Separator, and Queries for you.
     -   **Implement the `knapsack` function**:
-        -   Handle the base case (n=0 or capacity=0).
         -   Implement the recursive logic for Mode 1 (Max Value) and Mode 2 (Max Weight).
         -   Hint: Swapping `value` and `weight` logic based on `mode` allows reusing the same code structure.
+2.  **Analysis**:
+    -   At the end of your code, add a comment analyzing the **Time Complexity** of your recursive solution in terms of N.

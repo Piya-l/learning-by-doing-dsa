@@ -48,3 +48,5 @@ By B DESC: (5, 9) (10, 5) (10, 2)
     - Implement **Merge Sort** OR **Quick Sort**.
     - Implement a **helper function** to swap/compare nodes.
     - Handle the 4 modes strictly as defined.
+2.  **Analysis**:
+    - At the end of your code, add a comment analyzing the **Time Complexity** of your O(N log N) algorithm.

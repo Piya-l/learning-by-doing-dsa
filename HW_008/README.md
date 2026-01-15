@@ -48,3 +48,5 @@ By B DESC: (5, 9) (10, 5) (10, 2)
     - Implement one of the following sorting algorithms: **Bubble Sort**, **Insertion Sort**, or **Selection Sort**.
     - Implement a **helper function** to swap two nodes.
     - Handle the 4 modes strictly as defined.
+2.  **Analysis**:
+    - At the end of your code, add a comment analyzing the **Time Complexity** of your chosen sorting algorithm.

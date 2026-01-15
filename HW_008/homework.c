@@ -1,57 +1,29 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-typedef struct {
-  int A;
-  int B;
-} Node;
+// TODO: Define your Node struct
 
-// TODO: Implement a swap function
-void swap(Node *a, Node *b) {}
+// TODO: Implement Sorting Function (Bubble/Insertion/Selection)
 
-// TODO: Implement sorting logic
-// You can make 4 separate functions or one generic function with mode
-void sortNodes(Node arr[], int n, int mode) {
-  // Mode 1: A ASC, B ASC
-  // Mode 2: A DESC, B DESC
-  // Mode 3: B ASC, A ASC
-  // Mode 4: B DESC, A DESC
-}
-
-void printNodes(const char *label, Node arr[], int n) {
-  printf("%s: ", label);
-  for (int i = 0; i < n; i++) {
-    printf("(%d, %d) ", arr[i].A, arr[i].B);
-  }
-  printf("\n");
-}
+// TODO: Helper function to swap nodes
 
 int main() {
   int n;
-  if (scanf("%d", &n) != 1)
-    return 0;
+  scanf("%d", &n);
 
-  // Static allocation up to 100 is fine, or dynamic
-  Node nodes[100];
-  for (int i = 0; i < n; i++) {
-    scanf("%d %d", &nodes[i].A, &nodes[i].B);
-  }
+  // TODO: Allocate memory
 
-  // 1. By A ASC
-  sortNodes(nodes, n, 1);
-  printNodes("By A ASC", nodes, n);
+  // TODO: Read input
 
-  // 2. By A DESC
-  sortNodes(nodes, n, 2);
-  printNodes("By A DESC", nodes, n);
+  // TODO: Run Sorts and Print for each mode (A ASC, A DESC, B ASC, B DESC)
 
-  // 3. By B ASC
-  sortNodes(nodes, n, 3);
-  printNodes("By B ASC", nodes, n);
-
-  // 4. By B DESC
-  sortNodes(nodes, n, 4);
-  printNodes("By B DESC", nodes, n);
+  // TODO: Free memory
 
   return 0;
 }
+
+/**
+ * Analysis:
+ * Time Complexity: BigO( ... )
+ * Space Complexity: BigO( ... )
+ */

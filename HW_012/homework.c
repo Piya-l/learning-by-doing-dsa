@@ -66,3 +66,10 @@ int main() {
   freeTree(root);
   return 0;
 }
+
+/**
+ * Analysis:
+ * Best Case Time Complexity: BigO( ... )
+ * Worst Case Time Complexity: BigO( ... )
+ * Space Complexity: BigO( ... )
+ */
