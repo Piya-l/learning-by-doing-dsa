@@ -1,4 +1,4 @@
-# Task 2: Practice C Programming Language
+# Practice C Programming Language (Array and Pointer)
 
 You will be creating and editing the `homework.c` file. Your task is to ensure that the program outputs the correct message and handles user input as specified.
 
