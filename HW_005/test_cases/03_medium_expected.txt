@@ -1,0 +1,40 @@
+Frequency of 26: 2
+Indices: 43, 67
+Frequency of 22: 7
+Indices: 1, 8, 26, 38, 59, 70, 97
+Frequency of 43: 1
+Indices: 62
+Frequency of 12: 2
+Indices: 18, 96
+Frequency of 37: 5
+Indices: 34, 41, 51, 65, 90
+Frequency of 33: 1
+Indices: 29
+Frequency of 21: 3
+Indices: 50, 66, 87
+Frequency of 26: 2
+Indices: 43, 67
+Frequency of 18: 4
+Indices: 20, 53, 68, 77
+Frequency of 26: 2
+Indices: 43, 67
+Frequency of 56: 0
+Indices: None
+Frequency of 26: 2
+Indices: 43, 67
+Frequency of 28: 2
+Indices: 7, 42
+Frequency of 26: 2
+Indices: 43, 67
+Frequency of 44: 2
+Indices: 10, 98
+Frequency of 39: 3
+Indices: 3, 73, 80
+Frequency of 16: 1
+Indices: 63
+Frequency of 13: 0
+Indices: None
+Frequency of 56: 0
+Indices: None
+Frequency of 7: 3
+Indices: 17, 55, 93

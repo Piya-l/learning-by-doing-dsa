@@ -1,0 +1,6 @@
+Frequency of 10: 3
+Indices: 0, 2, 5
+Frequency of 20: 2
+Indices: 1, 3
+Frequency of 30: 1
+Indices: 4

@@ -1,0 +1,3 @@
+Frequency of 10: 3
+Frequency of 20: 2
+Frequency of 30: 1
