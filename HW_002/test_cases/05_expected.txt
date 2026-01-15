@@ -1,0 +1,86 @@
+Menu
+1. Add a shape
+2. Update a shape
+3. Delete a shape
+4. Display all shapes
+5. Exit
+Enter your choice: Enter the shape type (t for Triangle/r for Rectangle): Enter the width of the shape: Enter the height of the shape: Shape added successfully!
+Menu
+1. Add a shape
+2. Update a shape
+3. Delete a shape
+4. Display all shapes
+5. Exit
+Enter your choice: Enter the shape type (t for Triangle/r for Rectangle): Enter the width of the shape: Enter the height of the shape: Shape added successfully!
+Menu
+1. Add a shape
+2. Update a shape
+3. Delete a shape
+4. Display all shapes
+5. Exit
+Enter your choice: Enter the shape type (t for Triangle/r for Rectangle): Enter the width of the shape: Enter the height of the shape: Shape added successfully!
+Menu
+1. Add a shape
+2. Update a shape
+3. Delete a shape
+4. Display all shapes
+5. Exit
+Enter your choice: Enter the shape type (t for Triangle/r for Rectangle): Enter the width of the shape: Enter the height of the shape: Shape added successfully!
+Menu
+1. Add a shape
+2. Update a shape
+3. Delete a shape
+4. Display all shapes
+5. Exit
+Enter your choice: Enter the shape type (t for Triangle/r for Rectangle): Enter the width of the shape: Enter the height of the shape: Shape added successfully!
+Menu
+1. Add a shape
+2. Update a shape
+3. Delete a shape
+4. Display all shapes
+5. Exit
+Enter your choice: Enter the shape type (t for Triangle/r for Rectangle): Enter the width of the shape: Enter the height of the shape: Shape added successfully!
+Menu
+1. Add a shape
+2. Update a shape
+3. Delete a shape
+4. Display all shapes
+5. Exit
+Enter your choice: Shape 0 --> Shape Type: t Width: 0.0 Height: 5.0 Area: 0.0
+Shape 1 --> Shape Type: r Width: 101.0 Height: 5.1 Area: 517.4
+Shape 2 --> Shape Type: t Width: 88.9 Height: 5.1 Area: 227.7
+Shape 3 --> Shape Type: r Width: 1301.0 Height: 5.1 Area: 6665.0
+Shape 4 --> Shape Type: t Width: 88.9 Height: 0.0 Area: 0.0
+Shape 5 --> Shape Type: t Width: 0.9 Height: 335.1 Area: 147.5
+Menu
+1. Add a shape
+2. Update a shape
+3. Delete a shape
+4. Display all shapes
+5. Exit
+Enter your choice: Enter the index of the shape to delete: Shape deleted successfully!
+Menu
+1. Add a shape
+2. Update a shape
+3. Delete a shape
+4. Display all shapes
+5. Exit
+Enter your choice: Shape 0 --> Shape Type: t Width: 0.0 Height: 5.0 Area: 0.0
+Shape 1 --> Shape Type: r Width: 101.0 Height: 5.1 Area: 517.4
+Shape 2 --> Shape Type: r Width: 1301.0 Height: 5.1 Area: 6665.0
+Shape 3 --> Shape Type: t Width: 88.9 Height: 0.0 Area: 0.0
+Shape 4 --> Shape Type: t Width: 0.9 Height: 335.1 Area: 147.5
+Menu
+1. Add a shape
+2. Update a shape
+3. Delete a shape
+4. Display all shapes
+5. Exit
+Enter your choice: Invalid choice! Please enter a number between 1 and 5.
+Menu
+1. Add a shape
+2. Update a shape
+3. Delete a shape
+4. Display all shapes
+5. Exit
+Enter your choice: Exiting...

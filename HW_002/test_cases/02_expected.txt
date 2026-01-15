@@ -1,0 +1,28 @@
+Menu
+1. Add a shape
+2. Update a shape
+3. Delete a shape
+4. Display all shapes
+5. Exit
+Enter your choice: Enter the shape type (t for Triangle/r for Rectangle): Enter the width of the shape: Enter the height of the shape: Shape added successfully!
+Menu
+1. Add a shape
+2. Update a shape
+3. Delete a shape
+4. Display all shapes
+5. Exit
+Enter your choice: Enter the index of the shape to update: Enter the new shape type (t for Triangle/r for Rectangle): Enter the new width of the shape: Enter the new height of the shape: Shape updated successfully!
+Menu
+1. Add a shape
+2. Update a shape
+3. Delete a shape
+4. Display all shapes
+5. Exit
+Enter your choice: Shape 0 --> Shape Type: r Width: 7.0 Height: 14.0 Area: 98.0
+Menu
+1. Add a shape
+2. Update a shape
+3. Delete a shape
+4. Display all shapes
+5. Exit
+Enter your choice: Exiting...

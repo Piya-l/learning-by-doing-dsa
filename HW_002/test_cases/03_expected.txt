@@ -1,0 +1,35 @@
+Menu
+1. Add a shape
+2. Update a shape
+3. Delete a shape
+4. Display all shapes
+5. Exit
+Enter your choice: Enter the shape type (t for Triangle/r for Rectangle): Enter the width of the shape: Enter the height of the shape: Shape added successfully!
+Menu
+1. Add a shape
+2. Update a shape
+3. Delete a shape
+4. Display all shapes
+5. Exit
+Enter your choice: Enter the index of the shape to delete: Shape deleted successfully!
+Menu
+1. Add a shape
+2. Update a shape
+3. Delete a shape
+4. Display all shapes
+5. Exit
+Enter your choice: Invalid choice! Please enter a number between 1 and 5.
+Menu
+1. Add a shape
+2. Update a shape
+3. Delete a shape
+4. Display all shapes
+5. Exit
+Enter your choice: No shapes to display.
+Menu
+1. Add a shape
+2. Update a shape
+3. Delete a shape
+4. Display all shapes
+5. Exit
+Enter your choice: Exiting...
