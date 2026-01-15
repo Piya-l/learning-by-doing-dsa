@@ -1,0 +1,8 @@
+Preorder: 18 14 5 9 8 13 12 15 16 19
+Inorder: 5 8 9 12 13 14 15 16 18 19
+Postorder: 8 12 13 9 5 16 15 14 19 18
+Found 18
+Not Found 999
+Preorder: 15 5 9 8 13 12 16
+Inorder: 5 8 9 12 13 15 16
+Postorder: 8 12 13 9 5 16 15

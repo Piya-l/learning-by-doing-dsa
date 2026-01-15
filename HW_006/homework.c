@@ -1,29 +1,59 @@
 #include <stdio.h>
 #include <stdlib.h>
+#include <time.h>
 
-// TODO: Implement your recursive backtracking function
+// TODO: Implement Recursive Fibonacci
+// O(2^n)
+long long fib_recursive(int n) {
+  return 0; // Replace with your code
+}
+
+// TODO: Implement Iterative Fibonacci
+// O(n)
+long long fib_iterative(int n) {
+  return 0; // Replace with your code
+}
 
 int main() {
   int n;
-
-  // Read N
   if (scanf("%d", &n) != 1)
     return 0;
 
-  // TODO: Allocate memory for the grid
+  clock_t start, end;
+  double time_used;
 
-  // TODO: Read grid input
+  // Measure Recursive
+  start = clock();
+  long long res_rec = fib_recursive(n);
+  end = clock();
+  time_used = ((double)(end - start)) / CLOCKS_PER_SEC;
+  fprintf(stderr, "Recursive Time: %f seconds\n", time_used);
 
-  // TODO: Call recursive function to find Min Path Sum from (0,0) to (n-1, n-1)
-  // printf("%lld\n", min_sum);
+  // Measure Iterative
+  start = clock();
+  long long res_iter = fib_iterative(n);
+  end = clock();
+  time_used = ((double)(end - start)) / CLOCKS_PER_SEC;
+  fprintf(stderr, "Iterative Time: %f seconds\n", time_used);
 
-  // TODO: Free memory
+  // Verify consistency
+  if (res_rec != res_iter) {
+    fprintf(stderr,
+            "Error: Results do not match! Recursive: %lld, Iterative: %lld\n",
+            res_rec, res_iter);
+  }
+
+  // Print Result
+  printf("%lld\n", res_iter);
 
   return 0;
 }
 
 /**
  * Analysis:
- * Time Complexity: BigO( ... )
- * Space Complexity: BigO( ... )
+ * Recursive Time Complexity: BigO(...)
+ * Recursive Space Complexity: BigO(...)
+ *
+ * Iterative Time Complexity: BigO(...)
+ * Iterative Space Complexity: BigO(...)
  */

@@ -1,72 +1,38 @@
-# HW_006: Min Path Sum (Backtracking)
+# Fibonacci Complexity Analysis
 
-Given an `N x N` grid of integers (0-9), find the path from **(0, 0)** to **(N-1, N-1)** that produces the **Minimum Sum**.
-- You can move **Up**, **Down**, **Left**, or **Right**.
-- **Constraint**: You cannot visit the same cell twice in a single path.
-- **0** is a valid value and **can** be traversed.
+The goal of this assignment is to understand the performance difference between **Recursive** and **Iterative** algorithms.
 
-**Concept**: Recursion with Backtracking.
-
-## Input Format
-1.  Integer `N` (Grid Size).
-2.  `N` lines representing the grid rows.
-
-## Output Format
-- A single integer: The Minimum Sum of the path.
-- If no path exists, output `-1` (though with the given constraints, a path usually exists if N > 0).
-
-## Examples
-
-### Example 1
-**Input**:
-```text
-3
-1 1 1
-9 9 1
-9 9 1
-```
-**Output**:
-```text
-5
-```
-*Explanation*: Path: `(0,0)[1] -> (0,1)[1] -> (0,2)[1] -> (1,2)[1] -> (2,2)[1]`. Sum = 5.
-
-### Example 2
-**Input**:
-```text
-3
-0 5 9
-1 5 9
-1 1 0
-```
-**Output**:
-```text
-3
-```
-*Explanation*: Path: `(0,0)[0] -> (1,0)[1] -> (2,0)[1] -> (2,1)[1] -> (2,2)[0]`. Sum = 3.
-
-### Example 3
-**Input**:
-```text
-4
-0 9 9 9
-1 0 9 9
-9 1 0 9
-9 9 1 0
-```
-**Output**:
-```text
-3
-```
-*Explanation*: Path: `(0,0)->(1,0)->(1,1)->(2,1)->(2,2)->(3,2)->(3,3)`. Sum = 3.
-
+You will implement the Fibonacci sequence $F(n)$ where:
+- $F(0) = 0$
+- $F(1) = 1$
+- $F(n) = F(n-1) + F(n-2)$ for $n > 1$
 
 ## Instructions
 1.  **Edit `homework.c`**:
-    - Read `N` and the grid.
-    - Implement a `recursive` function `solve(r, c)`:
-        - Base case: `(r, c) == (N-1, N-1)`. Check if current sum is less than global min.
-        - Mark current cell as visited.
-        - Try all 4 directions.
-        - Unmark current cell (Backtrack).
-    - **Analysis**: At the end of your code, add a comment analyzing the **tight Big O** complexity of your solution for both Time and Space.
+    - Implement `fib_recursive(n)` using the mathematical definition directly.
+    - Implement `fib_iterative(n)` using a loop (or dynamic programming) to allow calculating larger $N$ instantly.
+    - Run the program with large inputs (e.g. $N=40$ or $N=45$) and observe the "Time taken" output.
+
+## Input Format
+- A single integer `N`.
+
+## Output Format
+- The program should print the $N$-th Fibonacci number.
+- (The template automatically prints timing information to `stderr`).
+
+## Example
+**Input**:
+```text
+10
+```
+**Output**:
+```text
+55
+```
+*(Timing info will appear in the console but not affect the output file)*
+
+## Analysis
+At the end of `homework.c`, add a comment containing the analysis.
+- **Recursive Approach**: Analyze its Time Complexity and Space Complexity.
+- **Iterative Approach**: Analyze its Time Complexity and Space Complexity.
+- **Comparison**: Why is the recursive version so slow for large $N$ compared to the iterative one?
