@@ -19,7 +19,7 @@ Indices: 20, 53, 68, 77
 Frequency of 26: 2
 Indices: 43, 67
 Frequency of 56: 0
-Indices: None
+Indices: (None)
 Frequency of 26: 2
 Indices: 43, 67
 Frequency of 28: 2
@@ -33,8 +33,8 @@ Indices: 3, 73, 80
 Frequency of 16: 1
 Indices: 63
 Frequency of 13: 0
-Indices: None
+Indices: (None)
 Frequency of 56: 0
-Indices: None
+Indices: (None)
 Frequency of 7: 3
 Indices: 17, 55, 93
