@@ -25,7 +25,7 @@ int knapsack(Item items[], int n, int capacity, int mode) {
 }
 
 int main() {
-  Item items[20];
+  Item items[200];
   int n = 0;
 
   // 1. Read Items until "-"
@@ -44,7 +44,7 @@ int main() {
     items[n].value = val;
     items[n].weight = wt;
     n++;
-    if (n >= 20)
+    if (n >= 200)
       break; // Limit
   }
 
