@@ -7,7 +7,7 @@
 > Note that BFS and DFS can apply to other types of trees or graphs.
 
 ## Operations
-1.  **INSERT** (`i <val>`): Add a value to the BST.
+1.  **INSERT** (`i <val>`): Add a value to the BST. **Note:** In this question, duplicates are ignored (only unique values are kept).
 2.  **DELETE** (`d <val>`): Remove a value.
 3.  **FIND** (`f <val>`): Search for a value.
 4.  **PRINT** (`p`): Print Pre/In/Post order traversals.
